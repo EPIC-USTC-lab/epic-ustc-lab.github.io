@@ -10,9 +10,9 @@ sections:
       title: |
         EPIC Lab
       text: |
-        **EPIC 实验室**（**E**nergy-efficient · **P**arallel · **I**ntelligent · **C**omputing）隶属于中国科学技术大学 · 苏州高等研究院，致力于<span class="epic-hero-accent">高能效智能计算</span>、<span class="epic-hero-accent">端侧智能与分布式计算</span>等方向的研究。
+        **EPIC 实验室**（**E**nergy-efficient · **P**arallel · **I**ntelligent · **C**omputing）隶属于中国科学技术大学 · 苏州高等研究院。我们研究如何让智能模型和应用在不同计算平台上<span class="epic-hero-accent">高效、可靠地运行</span>。
 
-        我们关注模型、系统与网络的协同设计，探索低时延、低能耗的智能计算方法。
+        研究涵盖高能效 AI 基础设施、端侧智能计算、智能体决策与执行以及天基智能计算。
     design:
       css_class: epic-ai-hero
       background:
@@ -30,17 +30,13 @@ sections:
   - block: markdown
     content:
       title: 研究方向
-      subtitle: 聚焦高效、可靠、可部署的智能计算系统
       text: |
-        ### 高能效智能计算
+        - **高能效 AI 基础设施** · 面向异构算力优化大模型推理、资源调度与功耗。
+        - **端侧智能计算** · 研究低比特量化、端侧模型部署与云边端协同。
+        - **智能体决策与执行** · 研究多步任务规划、工具调用和智能体操作系统。
+        - **天基智能计算** · 研究单星在轨处理、多星协同与星载计算可靠性。
 
-        面向 AI 基础设施中的算子、单机和多机系统，研究软硬件协同设计、AI 编译器、模型轻量化、运行时优化以及高效通信，重点解决计算、访存与通信瓶颈。
-
-        ### 基于 LLM 的端侧智能与分布式计算
-
-        将模型、上下文与网络视为可调度资源，围绕低比特模型、预算感知的长上下文系统和低轨卫星协同训推，在动态资源约束下持续提供可信、低时延、低能耗的智能能力。
-
-        {{% cta cta_link=./research/ cta_text=查看研究方向详情 %}}
+        {{% cta cta_link=./research/ cta_text=查看研究方向 %}}
     design:
       columns: '1'
 
@@ -49,7 +45,7 @@ sections:
       title: 团队成员
       subtitle: 教师团队
       text: |
-        实验室教师团队围绕高能效智能计算、端侧智能与分布式计算开展研究与人才培养。
+        实验室教师团队在计算机系统、人工智能与航天计算等领域开展研究与人才培养。
       user_groups:
         - 教师
       sort_by: Params.weight

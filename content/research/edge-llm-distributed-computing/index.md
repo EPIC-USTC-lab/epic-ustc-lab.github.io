@@ -2,6 +2,10 @@
 title: 基于 LLM 的端侧智能与分布式计算
 date: 2026-07-30
 weight: 20
+build:
+  list: never
+sitemap:
+  disable: true
 direction: 方向二
 summary: 将模型、上下文与网络视为可调度资源，在动态预算下提供低时延、低能耗的持续智能能力。
 lead: 将模型、上下文与网络共同视为可调度资源，让大模型在设备受限、预算变化和网络动态的环境中保持可用、高效与可靠。

@@ -2,6 +2,10 @@
 title: 高能效智能计算
 date: 2026-07-30
 weight: 10
+build:
+  list: never
+sitemap:
+  disable: true
 direction: 方向一
 summary: 面向智能计算基础设施中的算子、单机和多机系统，研究计算、访存与通信瓶颈下的高效智能计算方法。
 lead: 从算子、单机到多机系统，围绕计算、访存与通信三类核心瓶颈，探索模型、软件与硬件协同优化的智能计算基础设施。
